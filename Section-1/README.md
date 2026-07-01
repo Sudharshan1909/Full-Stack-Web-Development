@@ -1,4 +1,4 @@
-<!-- Section 1 – HTML Basics
+'''Section 1 – HTML Basics
 This project is a simple HTML page demonstrating foundational concepts of web development using basic HTML elements.
 
 Overview
@@ -26,4 +26,4 @@ Void Elements:
 
 <br> (Line Break)
 
-<hr> (Horizontal Rule) -->
+<hr> (Horizontal Rule)'''
