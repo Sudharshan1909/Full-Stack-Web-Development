@@ -5,13 +5,13 @@ Overview
 The page introduces core HTML concepts such as headings, paragraphs, and void elements. It serves as a beginner-friendly example to understand how HTML structures content on a webpage.
 
 Features
-Use of semantic heading tags (<h1>, <h2>, <h3>)
+Use of semantic heading tags (h1, h2, h3)
 
 Paragraph structuring with <p> tag
 
-Line breaks using <br> tag
+Line breaks using br tag
 
-Horizontal rule using <hr> tag
+Horizontal rule using hr tag
 
 Basic HTML5 document structure
 
@@ -24,6 +24,6 @@ Paragraph Tag
 
 Void Elements:
 
-<br> (Line Break)
+br (Line Break)
 
-<hr> (Horizontal Rule)'''
+hr (Horizontal Rule)'''
